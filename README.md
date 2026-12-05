@@ -75,4 +75,4 @@ To wire this up on a fresh repo:
 
 ## 📜 License
 
-MIT — do whatever you want, just keep the credit.
+Released under the [GNU Affero General Public License v3.0](LICENSE). See [CONTRIBUTING.md](CONTRIBUTING.md) if you'd like to help.
